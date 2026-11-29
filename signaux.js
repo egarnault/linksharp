@@ -2,7 +2,10 @@
    Pour publier une nouvelle semaine : ajouter un objet EN TÊTE de « semaines ».
    La page d'accueil affiche les 3 premiers signaux de la semaine la plus récente.
    Chaque signal doit avoir une source publique, datée. Pas de source, pas de signal.
-   Le bloc « en » de chaque semaine et de chaque signal sert à la version anglaise. */
+   Le bloc « en » de chaque semaine et de chaque signal sert à la version anglaise.
+   Après chaque modification, lancer : node scripts/prerender-signaux.js
+   (écrit les signaux en dur dans index.html, en.html, signaux.html et en-signals.html,
+   pour que Google et les IA les lisent sans JavaScript). */
 window.SIGNAUX = {
   "semaines": [
     {

@@ -151,8 +151,7 @@ h1 em,h2 em{font-style:normal;color:var(--blue)}
 .feed-foot{display:block;margin:14px 8px 2px;font-size:14px;color:#fff;font-weight:600}
 .feed-foot span{border-bottom:1px solid rgba(255,255,255,.4)}
 .feed-foot:hover span{border-color:#fff}
-.feed .feed-list li{opacity:0;transform:translateY(6px)}
-.feed.ready .feed-list li{animation:in .5s ease forwards;animation-delay:calc(var(--i) * 160ms + 500ms)}
+.feed.ready .feed-list li{opacity:0;transform:translateY(6px);animation:in .5s ease forwards;animation-delay:calc(var(--i) * 160ms + 500ms)}
 @keyframes in{to{opacity:1;transform:none}}
 
 /* Mur de logos */
@@ -533,6 +532,6 @@ section.week.current{border-top:0}
 }
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important}
-  .feed .feed-list li{opacity:1;transform:none}
+  .feed.ready .feed-list li{opacity:1;transform:none}
   html{scroll-behavior:auto}
 }
