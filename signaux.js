@@ -9,6 +9,164 @@
 window.SIGNAUX = {
   "semaines": [
     {
+      "id": "2026-s49",
+      "titre": "Semaine du 30 novembre au 4 décembre 2026",
+      "court": "30 nov.–4 déc. 2026",
+      "publie": "04/12/2026",
+      "signaux": [
+        {
+          "entreprise": "Quandela",
+          "lieu": "Île-de-France",
+          "secteur": "Informatique quantique",
+          "type": "Levée de fonds",
+          "date": "01/12/2026",
+          "resume": "130 M€ pour produire à grande échelle",
+          "quoi": "Lève 130 M€ (notamment Bpifrance, le fonds du Conseil européen de l'innovation, Equans et Habert Dassault Finance) pour passer de plusieurs milliers à plusieurs millions de composants par an : triplement de la ligne de Paris-Saclay et future salle blanche à Munich. Cinq machines déjà installées.",
+          "qui": "Équipementiers et intégrateurs de salles blanches, sous-traitants industriels, recruteurs d'ingénieurs, conseil pour une implantation en Allemagne.",
+          "contact": "Niccolo Somaschi, cofondateur et PDG",
+          "objet": "Votre salle blanche à Munich",
+          "accroche": "Bonjour Niccolo, j'ai lu que Quandela triplait sa ligne de Paris-Saclay et préparait une salle blanche à Munich. Monter deux chantiers de production en parallèle, c'est souvent le choix des partenaires qui fixe le calendrier.",
+          "source": {
+            "nom": "Alliancy",
+            "url": "https://alliancy.fr/quandela-leve-130-millions-deuros-pour-industrialiser-lordinateur-quantique-82f479b4-be69-4542-a329-fea839409379"
+          },
+          "en": {
+            "secteur": "Quantum computing",
+            "type": "Funding round",
+            "resume": "€130M to manufacture at scale",
+            "quoi": "Raises €130M (including Bpifrance, the European Innovation Council fund, Equans and Habert Dassault Finance) to go from several thousand to several million components a year: tripling its Paris-Saclay line and a future clean room in Munich. Five machines already installed.",
+            "qui": "Clean-room equipment makers and integrators, industrial subcontractors, engineering recruiters, advisers for setting up in Germany.",
+            "contact": "Niccolo Somaschi, co-founder and CEO",
+            "objet": "Your clean room in Munich",
+            "accroche": "Hi Niccolo, I read that Quandela is tripling its Paris-Saclay line and preparing a clean room in Munich. When you build two production sites in parallel, the choice of partners often sets the timeline.",
+            "date": "1 Dec 2026",
+            "lieu": "Île-de-France"
+          }
+        },
+        {
+          "entreprise": "Fundora",
+          "lieu": "Paris",
+          "secteur": "Plateforme d'investissement",
+          "type": "Levée de fonds",
+          "date": "03/12/2026",
+          "resume": "10 M€ pour partir aux États-Unis",
+          "quoi": "Lève 10 M€, dont la moitié en non-dilutif, avec notamment le family office de la famille Pariente. Objectif : accélérer aux États-Unis, lancer Fundora Prime pour les grands patrimoines et un marché secondaire. Une équipe anglophone doit être recrutée à Paris. 43 000 utilisateurs, plus de 100 M€ collectés depuis juin 2025.",
+          "qui": "Recruteurs de profils anglophones, avocats et conseil réglementaire pour les États-Unis, agences d'acquisition et de marketing financier.",
+          "contact": "Bradley Lafond et Alan Huet, cofondateurs",
+          "objet": "Votre équipe anglophone",
+          "accroche": "Bonjour Bradley, j'ai vu que Fundora levait 10 M€ et allait recruter une équipe anglophone à Paris pour partir aux États-Unis. Trouver ces profils pendant le lancement de Fundora Prime et du marché secondaire, ça fait beaucoup de chantiers en même temps.",
+          "source": {
+            "nom": "Maddyness",
+            "url": "https://www.maddyness.com/2026/12/03/fundora-leve-10-me-et-veut-partir-a-la-conquete-des-investisseurs-americains/"
+          },
+          "en": {
+            "secteur": "Investment platform",
+            "type": "Funding round",
+            "resume": "€10M to expand into the US",
+            "quoi": "Raises €10M, half of it non-dilutive, notably with the Pariente family office. Goal: speed up in the US, launch Fundora Prime for high-net-worth clients and a secondary market. An English-speaking team is to be hired in Paris. 43,000 users, over €100M collected since June 2025.",
+            "qui": "Recruiters for English-speaking profiles, US legal and regulatory advisers, acquisition and financial marketing agencies.",
+            "contact": "Bradley Lafond and Alan Huet, co-founders",
+            "objet": "Your English-speaking team",
+            "accroche": "Hi Bradley, I saw Fundora raised €10M and will hire an English-speaking team in Paris to expand into the US. Finding those people while launching Fundora Prime and a secondary market is a lot to run at once.",
+            "date": "3 Dec 2026",
+            "lieu": "Paris"
+          }
+        },
+        {
+          "entreprise": "InSpace",
+          "lieu": "Eindhoven (Pays-Bas)",
+          "secteur": "IA pour la visibilité des PME",
+          "type": "Levée de fonds",
+          "date": "03/12/2026",
+          "resume": "7,5 M€, de 20 à 120 salariés en un an",
+          "quoi": "Lève 7,5 M€ en capital-développement (tour mené par ALLSAFE Group et Rabobank) pour Nova, sa plateforme d'IA qui aide les PME à être visibles sur Google et dans les réponses de ChatGPT, Gemini ou Perplexity. Effectifs passés de 20 à 120 en un an, plus de 500 clients, un bureau récemment ouvert aux États-Unis.",
+          "qui": "Recruteurs et outils d'onboarding pour une équipe qui grossit vite, agences et revendeurs auprès des PME, conseil pour l'implantation aux États-Unis.",
+          "contact": "Jelle Engels, cofondateur",
+          "objet": "De 20 à 120 personnes",
+          "accroche": "Bonjour Jelle, passer de 20 à 120 personnes en un an tout en ouvrant un bureau aux États-Unis, c'est rare. À ce rythme, l'intégration des nouveaux arrivants devient souvent un sujet à part entière.",
+          "source": {
+            "nom": "Communiqué InSpace (GlobeNewswire)",
+            "url": "https://www.globenewswire.com/news-release/2026/12/03/3414490/0/fr/l-entreprise-technologique-inspace-l%C3%A8ve-7-5-millions-d-euros-en-capital-d%C3%A9veloppement.html"
+          },
+          "en": {
+            "secteur": "AI for SME online visibility",
+            "type": "Funding round",
+            "resume": "€7.5M, from 20 to 120 staff in a year",
+            "quoi": "Raises €7.5M in growth capital (led by ALLSAFE Group and Rabobank) for Nova, its AI platform that helps SMEs get found on Google and in answers from ChatGPT, Gemini or Perplexity. Headcount grew from 20 to 120 in a year, over 500 clients, a US office recently opened.",
+            "qui": "Recruiters and onboarding tools for a fast-growing team, agencies and resellers serving SMEs, advisers for US expansion.",
+            "contact": "Jelle Engels, co-founder",
+            "objet": "From 20 to 120 people",
+            "accroche": "Hi Jelle, going from 20 to 120 people in a year while opening a US office is rare. At that pace, onboarding new hires often becomes a project of its own.",
+            "date": "3 Dec 2026",
+            "lieu": "Eindhoven (Netherlands)"
+          }
+        },
+        {
+          "entreprise": "Silent Waves",
+          "lieu": "Grenoble",
+          "secteur": "Composants pour ordinateurs quantiques",
+          "type": "Industrialisation",
+          "date": "03/12/2026",
+          "resume": "8 M€ pour une salle blanche, livrée en 2027",
+          "quoi": "Première levée : 8 M€ menée par Pléiade Venture et French Tech Seed (Bpifrance), avec BNP Paribas Développement, le fonds Avenir Industrie Auvergne-Rhône-Alpes et C2AD. Elle finance L'Arsenal, une salle blanche qui doit multiplier par cinq la production de ses amplificateurs pour ordinateurs quantiques. Fin du chantier prévue en 2027.",
+          "qui": "Équipements et maintenance de salles blanches, cryogénie, construction industrielle, recrutement de techniciens.",
+          "contact": "Luca Planat, cofondateur et directeur général",
+          "objet": "Le chantier de L'Arsenal",
+          "accroche": "Bonjour Luca, félicitations pour cette première levée. Construire L'Arsenal sans interrompre les livraisons en cours demande un vrai équilibre jusqu'à la fin du chantier en 2027.",
+          "source": {
+            "nom": "Bpifrance (communiqué)",
+            "url": "https://presse.bpifrance.fr/silent-waves-leve-8-millions-deuros-pour-accelerer-son-developpement-industriel/?lang=fra"
+          },
+          "en": {
+            "secteur": "Components for quantum computers",
+            "type": "Scaling production",
+            "resume": "€8M for a clean room, due in 2027",
+            "quoi": "First funding round: €8M led by Pléiade Venture and French Tech Seed (Bpifrance), with BNP Paribas Développement, the Avenir Industrie Auvergne-Rhône-Alpes fund and C2AD. It pays for L'Arsenal, a clean room meant to multiply by five the output of its amplifiers for quantum computers. Construction due to finish in 2027.",
+            "qui": "Clean-room equipment and maintenance, cryogenics, industrial construction, technician recruitment.",
+            "contact": "Luca Planat, co-founder and CEO",
+            "objet": "The L'Arsenal build",
+            "accroche": "Hi Luca, congratulations on this first round. Building L'Arsenal without interrupting current deliveries takes real balance until construction ends in 2027.",
+            "date": "3 Dec 2026",
+            "lieu": "Grenoble"
+          }
+        },
+        {
+          "entreprise": "AUM-Biosync",
+          "lieu": "France",
+          "secteur": "Logiciels pour les services de secours",
+          "type": "Recrutements",
+          "date": "03/12/2026",
+          "resume": "Une vingtaine de recrutements d'ici fin 2027",
+          "quoi": "L'éditeur, dont les logiciels équipent surtout les services départementaux d'incendie et de secours (SDIS), prévoit une vingtaine de recrutements d'ici fin 2027 pour doubler ses 18 salariés : développeurs, cybersécurité, data et IA agentique. Il vise aussi la santé, les transports et la logistique ; l'export pèse 10 à 12 % de son activité.",
+          "qui": "Recruteurs tech et cybersécurité, conseil export (Benelux, pays germanophones), agences B2B pour aborder la santé et la logistique.",
+          "contact": "Marc Riedel, Martial Boulesteix et Sebastian Grauwin, fondateurs",
+          "objet": "Vos vingt recrutements",
+          "accroche": "Bonjour, j'ai lu qu'AUM-Biosync voulait doubler ses effectifs d'ici fin 2027. Recruter en cybersécurité et en IA tout en ouvrant de nouveaux secteurs, c'est souvent là que le temps manque.",
+          "source": {
+            "nom": "J'aime les startups",
+            "url": "https://www.jaimelesstartups.fr/aum-biosync-biosynchronisation-sante-innovation/"
+          },
+          "en": {
+            "secteur": "Software for emergency services",
+            "type": "Hiring",
+            "resume": "About 20 hires by end of 2027",
+            "quoi": "The software maker, whose tools are mainly used by French fire and rescue services (SDIS), plans about 20 hires by end of 2027 to double its 18 staff: developers, cybersecurity, data and agentic AI. It is also targeting healthcare, transport and logistics; exports account for 10 to 12% of its business.",
+            "qui": "Tech and cybersecurity recruiters, export advisers (Benelux, German-speaking countries), B2B agencies to enter healthcare and logistics.",
+            "contact": "Marc Riedel, Martial Boulesteix and Sebastian Grauwin, founders",
+            "objet": "Your twenty hires",
+            "accroche": "Hello, I read that AUM-Biosync wants to double its headcount by end of 2027. Hiring in cybersecurity and AI while entering new sectors is often where time runs short.",
+            "date": "3 Dec 2026",
+            "lieu": "France"
+          }
+        }
+      ],
+      "en": {
+        "titre": "Week of 30 November–4 December 2026",
+        "court": "30 Nov–4 Dec 2026",
+        "publie": "4 Dec 2026"
+      }
+    },
+    {
       "id": "2026-s48",
       "titre": "Semaine du 23 au 27 novembre 2026",
       "court": "23–27 nov. 2026",
