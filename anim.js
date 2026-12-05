@@ -25,7 +25,7 @@
   root.classList.add("anim");
   function count(el){
     var n = +el.dataset.n, t0 = null, dur = 900;
-    function step(t){ if(!t0) t0 = t; var p = Math.min(1, (t - t0) / dur); el.textContent = Math.round(n * (1 - Math.pow(1 - p, 3))); if(p < 1) requestAnimationFrame(step); }
+    function step(t){ if(!t0) t0 = t; var p = Math.min(1, (t - t0) / dur); el.textContent = Math.round(n * (1 - Math.pow(1 - p, 3))) + (p < 1 ? "" : (el.dataset.s || "")); if(p < 1) requestAnimationFrame(step); }
     el.textContent = "0"; requestAnimationFrame(step);
   }
   var io = new IntersectionObserver(function(es){
