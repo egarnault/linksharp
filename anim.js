@@ -38,3 +38,15 @@
   }, {threshold:.25, rootMargin:"0px 0px -40px 0px"});
   items.forEach(function(el){ io.observe(el); });
 })();
+
+/* Accueil, mobile : bouton « Réserver » collant, visible entre le hero et l'appel final */
+(function(){
+  var bar = document.querySelector(".mcta"); if(!bar || !("IntersectionObserver" in window)) return;
+  var hero = document.querySelector(".hero"), end = document.querySelector(".cta-band, .sf");
+  if(!hero || !end) return;
+  bar.hidden = false;
+  var pastHero = false, atEnd = false;
+  function upd(){ bar.classList.toggle("on", pastHero && !atEnd); }
+  new IntersectionObserver(function(es){ pastHero = !es[0].isIntersecting && es[0].boundingClientRect.top < 0; upd(); }).observe(hero);
+  new IntersectionObserver(function(es){ atEnd = es[0].isIntersecting || es[0].boundingClientRect.top < 0; upd(); }).observe(end);
+})();
