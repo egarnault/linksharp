@@ -262,6 +262,8 @@ h1 em,h2 em{font-style:normal;color:var(--blue)}
 .offer-p{display:flex;align-items:baseline;gap:10px;margin:22px 0 24px;padding-bottom:24px;border-bottom:1px solid var(--rule)}
 .offer-p b{font-size:52px;font-weight:800;letter-spacing:-.04em;line-height:1}
 .offer-p span{color:var(--muted);font-size:15px}
+.offer-alt{margin:-12px 0 22px;font-size:15px;color:var(--muted)}
+.offer-alt b{color:var(--ink,#111);font-weight:700}
 .ticks{list-style:none;display:grid;gap:10px;margin-bottom:30px}
 .ticks li{position:relative;padding-left:30px;font-size:16px}
 .ticks li::before{content:"";position:absolute;left:0;top:.2em;width:18px;height:18px;border-radius:50%;background:#E9EDFF url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='M5 9.2l2.6 2.5L13 6.4' fill='none' stroke='%233651E0' stroke-width='2'/%3E%3C/svg%3E") center/18px no-repeat}
