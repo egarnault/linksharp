@@ -9,6 +9,164 @@
 window.SIGNAUX = {
   "semaines": [
     {
+      "id": "2026-s50",
+      "titre": "Semaine du 7 au 11 décembre 2026",
+      "court": "7–11 déc. 2026",
+      "publie": "11/12/2026",
+      "signaux": [
+        {
+          "entreprise": "Dotfile",
+          "lieu": "Paris",
+          "secteur": "Conformité financière (IA)",
+          "type": "Ouverture de marché",
+          "date": "08/12/2026",
+          "resume": "12 M$ et un premier bureau à New York",
+          "quoi": "Lève 12 M$ en série A, menée par les fonds américains Proofpoint Capital et Companyon Ventures, avec Seaya Ventures, Serena et Hexa. Ses agents d'IA automatisent la vérification des clients et la conformité des institutions financières. Plus de 100 clients dans 15 pays, plus de 80 % du chiffre d'affaires hors de France, dont plus d'un tiers aux États-Unis. Un premier bureau à New York est prévu début 2027, après Londres en 2024.",
+          "qui": "Conseil et avocats pour une implantation aux États-Unis, recruteurs de profils commerciaux américains, immobilier de bureaux à New York, agences de marketing B2B pour la finance.",
+          "contact": "Vasco Alexandre et Titouan Benoit, cofondateurs",
+          "objet": "Votre bureau à New York",
+          "accroche": "Bonjour Vasco, j'ai lu que Dotfile ouvrait un premier bureau à New York début 2027, alors que plus d'un tiers de votre chiffre d'affaires vient déjà des États-Unis. Monter une équipe sur place en quelques mois, c'est souvent là que le calendrier se joue.",
+          "source": {
+            "nom": "Maddyness",
+            "url": "https://www.maddyness.com/2026/12/08/dotfile-leve-12-millions-de-dollars-pour-automatiser-la-conformite-grace-a-lia/"
+          },
+          "en": {
+            "secteur": "Financial compliance (AI)",
+            "type": "New market",
+            "resume": "$12M and a first office in New York",
+            "quoi": "Raises $12M in a Series A led by US funds Proofpoint Capital and Companyon Ventures, with Seaya Ventures, Serena and Hexa. Its AI agents automate client verification and compliance for financial institutions. Over 100 clients in 15 countries, over 80% of revenue outside France, more than a third of it in the US. A first New York office is planned for early 2027, after London in 2024.",
+            "qui": "US expansion advisers and lawyers, recruiters for US sales profiles, office space in New York, B2B marketing agencies for finance.",
+            "contact": "Vasco Alexandre and Titouan Benoit, co-founders",
+            "objet": "Your New York office",
+            "accroche": "Hi Vasco, I read that Dotfile is opening a first office in New York in early 2027, with over a third of your revenue already coming from the US. Building a local team within a few months is often where the timeline is won or lost.",
+            "date": "8 Dec 2026",
+            "lieu": "Paris"
+          }
+        },
+        {
+          "entreprise": "ThrillStage",
+          "lieu": "Lyon",
+          "secteur": "Salles de spectacle et événements",
+          "type": "Levée de fonds",
+          "date": "11/12/2026",
+          "resume": "25 M€ pour grandir en France et en Europe",
+          "quoi": "L'exploitant de la LDLC Arena (Décines-Charpieu, plus de 2,5 millions de spectateurs depuis 2023) boucle une augmentation de capital de 25 M€ menée par Holnest, avec 13 partenaires. Trois axes : concevoir et construire des salles, exploiter des salles existantes, prendre des participations dans des événements culturels et sportifs. 60 salariés, dont une partie devient actionnaire. Objectif affiché : se développer en France et en Europe.",
+          "qui": "Constructeurs et bureaux d'études pour salles de spectacle, équipements scéniques et billetterie, prestataires événementiels, conseil en implantation à l'étranger.",
+          "contact": "Alexandre Aulas, directeur général",
+          "objet": "Vos prochaines salles",
+          "accroche": "Bonjour Alexandre, j'ai lu que ThrillStage levait 25 M€ pour concevoir et exploiter de nouvelles salles en France et en Europe. Quand on prépare plusieurs projets de salles à la fois, le choix des partenaires se fait souvent très en amont.",
+          "source": {
+            "nom": "Lyon Éco et Culture",
+            "url": "https://www.lyonecoetculture.fr/thrillstage-leve-25-millions-deuros-pour-accelerer-en-europe/"
+          },
+          "en": {
+            "secteur": "Live venues and events",
+            "type": "Funding round",
+            "resume": "€25M to grow in France and Europe",
+            "quoi": "The operator of the LDLC Arena (Décines-Charpieu, over 2.5 million spectators since 2023) closes a €25M capital increase led by Holnest, with 13 partners. Three focus areas: designing and building venues, operating existing venues, and taking stakes in cultural and sporting events. 60 employees, some of whom become shareholders. Stated goal: grow in France and Europe.",
+            "qui": "Venue builders and design firms, stage equipment and ticketing providers, event services, advisers for expanding abroad.",
+            "contact": "Alexandre Aulas, CEO",
+            "objet": "Your next venues",
+            "accroche": "Hi Alexandre, I read that ThrillStage raised €25M to design and run new venues in France and Europe. When several venue projects are in the works at once, partners are often chosen very early.",
+            "date": "11 Dec 2026",
+            "lieu": "Lyon"
+          }
+        },
+        {
+          "entreprise": "Biohap",
+          "lieu": "Bretagne",
+          "secteur": "Traitement des eaux industrielles",
+          "type": "Ouverture de site",
+          "date": "07/12/2026",
+          "resume": "Premier site industriel à Vitré",
+          "quoi": "La start-up rennaise ouvre son premier site industriel à Vitré : plus de 300 m², extensible à 600 m² d'ici trois ans, avec deux ateliers et une zone de stockage pouvant garder jusqu'à 10 tonnes de produit conditionné. Son matériau breveté retire le chrome, le cuivre, le plomb, le zinc et le cadmium des eaux industrielles. Plusieurs tonnes déjà commandées pour début 2027, livraison en 48 h dans toute la France métropolitaine.",
+          "qui": "Fournisseurs d'emballages et de conditionnement, transporteurs et logisticiens, équipements d'atelier, recruteurs pour la production.",
+          "contact": "Maxence Seillery, cofondateur et directeur général",
+          "objet": "Votre site de Vitré",
+          "accroche": "Bonjour Maxence, j'ai vu que Biohap ouvrait son premier site industriel à Vitré, avec plusieurs tonnes déjà commandées pour début 2027. Tenir des livraisons en 48 h partout en France dès le démarrage, ça se prépare souvent avant les premiers volumes.",
+          "source": {
+            "nom": "Bretagne Économique",
+            "url": "https://www.bretagne-economique.com/actualites/biohap-ouvre-son-premier-site-industriel-a-vitre/"
+          },
+          "en": {
+            "secteur": "Industrial wastewater treatment",
+            "type": "New site",
+            "resume": "First industrial site in Vitré",
+            "quoi": "The Rennes start-up opens its first industrial site in Vitré: over 300 m², expandable to 600 m² within three years, with two workshops and a storage area holding up to 10 tonnes of packaged product. Its patented material removes chromium, copper, lead, zinc and cadmium from industrial wastewater. Several tonnes already ordered for early 2027, 48-hour delivery across mainland France.",
+            "qui": "Packaging suppliers, carriers and logistics providers, workshop equipment, production recruiters.",
+            "contact": "Maxence Seillery, co-founder and CEO",
+            "objet": "Your Vitré site",
+            "accroche": "Hi Maxence, I saw that Biohap is opening its first industrial site in Vitré, with several tonnes already ordered for early 2027. Holding 48-hour delivery across France from day one usually needs preparing before the first volumes.",
+            "date": "7 Dec 2026",
+            "lieu": "Brittany"
+          }
+        },
+        {
+          "entreprise": "Quobly",
+          "lieu": "France",
+          "secteur": "Ordinateurs quantiques sur silicium",
+          "type": "Levée de fonds",
+          "date": "08/12/2026",
+          "resume": "+25 M€, série A portée à 140 M€",
+          "quoi": "Ajoute 25 M€ à sa série A (ISALT, ALC Capital, Fonds Innovation Défense), qui atteint 140 M€. Les fonds servent à renforcer ses équipes commerciales et techniques à l'international et à déployer ses premiers systèmes : Alloy Pioneer entre en test sur la plateforme quantique d'OVHcloud fin décembre 2026, ouverture au public prévue au premier trimestre 2027. Une commande ferme pour une machine.",
+          "qui": "Recruteurs d'ingénieurs et de commerciaux à l'international, centres de calcul et hébergeurs, conseil pour la mise sur le marché, agences de marketing tech.",
+          "contact": "Maud Vinet, cofondatrice et directrice générale",
+          "objet": "Vos équipes à l'international",
+          "accroche": "Bonjour Maud, j'ai lu que Quobly portait sa série A à 140 M€ et allait renforcer ses équipes commerciales et techniques à l'international. Recruter ces profils au moment où Alloy Pioneer arrive sur le cloud, ça fait deux chantiers en même temps.",
+          "source": {
+            "nom": "Tech.eu",
+            "url": "https://tech.eu/2026/12/08/quobly-brings-series-a-to-eur140m-to-scale-its-silicon-based-quantum-computers/"
+          },
+          "en": {
+            "secteur": "Silicon-based quantum computers",
+            "type": "Funding round",
+            "resume": "+€25M, Series A now at €140M",
+            "quoi": "Adds €25M to its Series A (ISALT, ALC Capital, French Defense Innovation Fund), bringing it to €140M. The money will grow its international sales and technical teams and deploy its first systems: Alloy Pioneer enters testing on OVHcloud's quantum platform in late December 2026, with public availability planned for Q1 2027. One firm order for a machine.",
+            "qui": "Recruiters for international engineering and sales roles, data centres and hosting providers, go-to-market advisers, tech marketing agencies.",
+            "contact": "Maud Vinet, co-founder and CEO",
+            "objet": "Your international teams",
+            "accroche": "Hi Maud, I read that Quobly brought its Series A to €140M and will grow its international sales and technical teams. Hiring those profiles just as Alloy Pioneer reaches the cloud means two big projects at once.",
+            "date": "8 Dec 2026",
+            "lieu": "France"
+          }
+        },
+        {
+          "entreprise": "Trame Labs",
+          "lieu": "France",
+          "secteur": "Logiciel pour directions financières",
+          "type": "Levée de fonds",
+          "date": "09/12/2026",
+          "resume": "4 M$ pour renforcer tech et ventes",
+          "quoi": "Lève 4 M$ menés par Sistafund, avec Passion Capital, Arāya Ventures et des business angels. Sa plateforme permet aux équipes financières de créer leurs propres outils de reporting et de prévision avec l'IA, en se connectant à plus de 120 logiciels et 1 000 banques. Lancée en septembre 2026, une vingtaine de clients (dont Indy, Typology, Sunrise). Les fonds servent à renforcer les équipes techniques et commerciales et à préparer l'international.",
+          "qui": "Recruteurs tech et commerciaux, agences d'acquisition B2B pour la finance, intégrateurs et éditeurs partenaires, conseil pour l'international.",
+          "contact": "Mathilde Dujon, cofondatrice et directrice générale",
+          "objet": "Votre équipe commerciale",
+          "accroche": "Bonjour Mathilde, j'ai vu que Trame Labs levait 4 M$ pour renforcer ses équipes techniques et commerciales, trois mois après son lancement. Au-delà des vingt premiers clients, c'est souvent là que la première équipe commerciale se dessine.",
+          "source": {
+            "nom": "Maddyness",
+            "url": "https://www.maddyness.com/2026/12/09/deux-anciennes-de-qonto-et-de-sumup-levent-4-millions-de-dollars-pour-trame-labs/"
+          },
+          "en": {
+            "secteur": "Software for finance teams",
+            "type": "Funding round",
+            "resume": "$4M to grow tech and sales",
+            "quoi": "Raises $4M led by Sistafund, with Passion Capital, Arāya Ventures and business angels. Its platform lets finance teams build their own reporting and forecasting tools with AI, connecting to over 120 software tools and 1,000 banks. Launched in September 2026, about twenty clients (including Indy, Typology, Sunrise). The money will strengthen technical and sales teams and prepare international expansion.",
+            "qui": "Tech and sales recruiters, B2B acquisition agencies for finance, integration and software partners, international expansion advisers.",
+            "contact": "Mathilde Dujon, co-founder and CEO",
+            "objet": "Your sales team",
+            "accroche": "Hi Mathilde, I saw that Trame Labs raised $4M to strengthen its technical and sales teams, three months after launch. Moving on from the first twenty clients is often when the first sales team takes shape.",
+            "date": "9 Dec 2026",
+            "lieu": "France"
+          }
+        }
+      ],
+      "en": {
+        "titre": "Week of 7–11 December 2026",
+        "court": "7–11 Dec 2026",
+        "publie": "11 Dec 2026"
+      }
+    },
+    {
       "id": "2026-s49",
       "titre": "Semaine du 30 novembre au 4 décembre 2026",
       "court": "30 nov.–4 déc. 2026",
