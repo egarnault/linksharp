@@ -9,6 +9,193 @@
 window.SIGNAUX = {
   "semaines": [
     {
+      "id": "2026-s51",
+      "titre": "Semaine du 14 au 18 décembre 2026",
+      "court": "14–18 déc. 2026",
+      "publie": "18/12/2026",
+      "signaux": [
+        {
+          "entreprise": "Calcore",
+          "lieu": "Paris",
+          "secteur": "Centres de données pour l'IA",
+          "type": "Levée de fonds",
+          "date": "15/12/2026",
+          "resume": "31 M€ et un premier site en Normandie",
+          "quoi": "Lève 31 M€ en amorçage, menés par Serena et Impala, avec d'autres investisseurs et des business angels. Créée en 2025, la start-up construit des centres de données pour l'IA au plus près de la production d'électricité. Premier site, NRD#1 en Normandie, alimenté par une centrale biomasse voisine : 22 MW en première phase, livraison prévue en décembre 2027, pour un projet d'environ 110 M€ au total. Suivront un site de 60 MW fin 2028, puis des sites de plus de 100 MW en 2029 et 2030. L'équipe, passée de 4 à 10 personnes, recrute en développement de sites, ingénierie, commercial et financement.",
+          "qui": "Entreprises de construction et d'électricité industrielle, fournisseurs de refroidissement et d'équipements pour centres de données, bureaux d'études, recruteurs d'ingénieurs, conseil en financement d'infrastructures.",
+          "contact": "Louis Lacaille, cofondateur et directeur général",
+          "objet": "Votre site NRD#1 en Normandie",
+          "accroche": "Bonjour Louis, j'ai lu que Calcore levait 31 M€ et visait la livraison de son premier site normand, NRD#1, en décembre 2027. Pour tenir ce délai, le choix des entreprises de chantier se fait souvent dès maintenant.",
+          "source": {
+            "nom": "Tech Funding News",
+            "url": "https://techfundingnews.com/calcore-31m-seed-data-centres-near-power/"
+          },
+          "en": {
+            "secteur": "AI data centres",
+            "type": "Funding round",
+            "resume": "€31M and a first site in Normandy",
+            "quoi": "Raises €31M in a seed round led by Serena and Impala, with other investors and business angels. Founded in 2025, the start-up builds AI data centres right next to power generation. Its first site, NRD#1 in Normandy, runs on a neighbouring biomass plant: 22 MW in a first phase, delivery planned for December 2027, for a project of about €110M in total. Next come a 60 MW site in late 2028, then sites above 100 MW in 2029 and 2030. The team, up from 4 to 10 people, is hiring in site development, engineering, sales and financing.",
+            "qui": "Construction and industrial electrical contractors, cooling and data centre equipment suppliers, engineering firms, engineering recruiters, infrastructure financing advisers.",
+            "contact": "Louis Lacaille, co-founder and CEO",
+            "objet": "Your NRD#1 site in Normandy",
+            "accroche": "Hi Louis, I read that Calcore raised €31M and is aiming to deliver its first Normandy site, NRD#1, in December 2027. To hold that date, construction partners are often chosen right now.",
+            "date": "15 Dec 2026",
+            "lieu": "Paris"
+          }
+        },
+        {
+          "entreprise": "Entech",
+          "lieu": "Quimper",
+          "secteur": "Stockage d'énergie renouvelable",
+          "type": "Contrat remporté",
+          "date": "18/12/2026",
+          "resume": "Un contrat record de 40 M€",
+          "quoi": "Le spécialiste quimpérois du stockage et de la gestion des énergies renouvelables décroche un contrat de 40 M€, un record pour lui et plus que son chiffre d'affaires 2024 (35 M€). Il va construire une centrale de stockage par batteries de 90 MW (180 MWh) : environ 18 mois de chantier, mise en service prévue en 2028, puis cinq ans de maintenance. Le client n'est pas nommé. Entech est présent à Quimper, Angers, Toulouse, Paris, Vannes et Lyon.",
+          "qui": "Génie civil et terrassement, électriciens haute tension, transporteurs d'équipements lourds, fournisseurs de systèmes de refroidissement, recruteurs de techniciens et de chefs de chantier.",
+          "contact": "Alexis Chalot, directeur général adjoint",
+          "objet": "Votre centrale de 90 MW",
+          "accroche": "Bonjour Alexis, j'ai lu qu'Entech avait décroché un contrat de 40 M€ pour une centrale de stockage de 90 MW, mise en service prévue en 2028. Sur un chantier d'environ 18 mois, les sous-traitants se choisissent souvent dès les premières études.",
+          "source": {
+            "nom": "Le Journal des Entreprises",
+            "url": "https://www.lejournaldesentreprises.com/energie/energie-entech-decroche-un-contrat-record-de-40-millions-d-euros/"
+          },
+          "en": {
+            "secteur": "Renewable energy storage",
+            "type": "Contract won",
+            "resume": "A record €40M contract",
+            "quoi": "The Quimper-based renewable energy storage and management specialist wins a €40M contract, a record for the company and more than its 2024 revenue (€35M). It will build a 90 MW (180 MWh) battery storage plant: about 18 months of construction, commissioning planned for 2028, then five years of maintenance. The client is not named. Entech has sites in Quimper, Angers, Toulouse, Paris, Vannes and Lyon.",
+            "qui": "Civil works and earthmoving, high-voltage electricians, heavy equipment hauliers, cooling system suppliers, recruiters of technicians and site managers.",
+            "contact": "Alexis Chalot, deputy managing director",
+            "objet": "Your 90 MW plant",
+            "accroche": "Hi Alexis, I read that Entech won a €40M contract for a 90 MW storage plant, with commissioning planned for 2028. On a build of about 18 months, subcontractors are often chosen during the very first studies.",
+            "date": "18 Dec 2026",
+            "lieu": "Quimper"
+          }
+        },
+        {
+          "entreprise": "Linxea",
+          "lieu": "Angers",
+          "secteur": "Épargne en ligne",
+          "type": "Ouverture de site",
+          "date": "14/12/2026",
+          "resume": "Un site à Angers et 100 emplois en quatre ans",
+          "quoi": "Linxea, qui se présente comme le leader français indépendant de l'épargne en ligne et compte 160 salariés, s'implante à Angers en février 2027 avec une dizaine de collaborateurs au départ. L'entreprise prévoit 100 emplois en quatre ans, avec une montée en puissance progressive, selon un communiqué d'Angers Loire Métropole.",
+          "qui": "Recruteurs et agences d'emploi en Pays de la Loire, aménagement et mobilier de bureaux, prestataires informatiques et télécoms, organismes de formation pour les nouveaux arrivants.",
+          "contact": "Direction générale et ressources humaines",
+          "objet": "Votre arrivée à Angers",
+          "accroche": "Bonjour, j'ai lu que Linxea ouvrait un site à Angers en février avec une dizaine de collaborateurs, et 100 emplois prévus en quatre ans. Passer de dix à cent personnes sur un nouveau site, ça se prépare souvent dès les premières embauches.",
+          "source": {
+            "nom": "Ouest-France",
+            "url": "https://www.ouest-france.fr/economie/entreprises/recrutement/une-montee-en-puissance-progressive-cette-entreprise-simplante-a-angers-et-compte-recruter-100-personnes-en-quatre-ans-94407a86-f7f3-11f1-a42a-9e0dd52ecb90"
+          },
+          "en": {
+            "secteur": "Online savings",
+            "type": "New site",
+            "resume": "A site in Angers and 100 jobs in four years",
+            "quoi": "Linxea, which describes itself as France's leading independent online savings provider and has 160 employees, opens a site in Angers in February 2027 with about ten staff at first. The company plans 100 jobs over four years, growing step by step, according to a press release from Angers Loire Métropole.",
+            "qui": "Recruiters and staffing agencies in Pays de la Loire, office fit-out and furniture, IT and telecom providers, training providers for new hires.",
+            "contact": "Management and HR",
+            "objet": "Your move to Angers",
+            "accroche": "Hello, I read that Linxea is opening a site in Angers in February with about ten staff, and 100 jobs planned over four years. Growing from ten to a hundred people on a new site is often prepared from the very first hires.",
+            "date": "14 Dec 2026",
+            "lieu": "Angers"
+          }
+        },
+        {
+          "entreprise": "Heliaq Solutions",
+          "lieu": "France",
+          "secteur": "Cybersécurité",
+          "type": "Marché public remporté",
+          "date": "14/12/2026",
+          "resume": "Un accord-cadre cyber jusqu'à 50 M€",
+          "quoi": "La Centrale d'Achat Public des Territoires attribue à Heliaq Solutions un accord-cadre de détection et de réponse aux incidents de cybersécurité : jusqu'à 50 M€ HT sur 48 mois, soit 12,5 M€ par an au maximum (un plafond, pas une dépense garantie). Notifié le 13 novembre, publié le 8 décembre dans les données ouvertes de la commande publique (réf. 202626-014-01000). C'est le plus gros marché informatique de la semaine relevé par Informatique News.",
+          "qui": "Éditeurs d'outils de détection et de supervision, sous-traitants et analystes en cybersécurité, recruteurs de profils SOC, formateurs en cybersécurité.",
+          "contact": "Direction commerciale",
+          "objet": "Votre accord-cadre cyber",
+          "accroche": "Bonjour, j'ai vu que la Centrale d'Achat Public des Territoires vous avait attribué l'accord-cadre de détection et de réponse aux incidents cyber, sur 48 mois. Quand les premières commandes arrivent sur un accord-cadre de cette taille, la capacité à monter en charge vite compte souvent autant que l'offre.",
+          "source": {
+            "nom": "Informatique News",
+            "url": "https://www.informatiquenews.fr/marches-publics-it-semaine-50-2026-272904"
+          },
+          "en": {
+            "secteur": "Cybersecurity",
+            "type": "Public contract won",
+            "resume": "A cyber framework agreement worth up to €50M",
+            "quoi": "The Centrale d'Achat Public des Territoires (a French public purchasing body) awards Heliaq Solutions a framework agreement for cyber incident detection and response: up to €50M excl. VAT over 48 months, i.e. at most €12.5M a year (a ceiling, not guaranteed spending). Notified on 13 November, published on 8 December in France's open public procurement data (ref. 202626-014-01000). It is the largest IT contract of the week listed by Informatique News.",
+            "qui": "Detection and monitoring software vendors, cybersecurity subcontractors and analysts, SOC recruiters, cybersecurity trainers.",
+            "contact": "Sales management",
+            "objet": "Your cyber framework agreement",
+            "accroche": "Hello, I saw that the Centrale d'Achat Public des Territoires awarded you the cyber incident detection and response framework agreement, over 48 months. When the first orders come in on a framework this size, the ability to scale up fast often matters as much as the offer.",
+            "date": "14 Dec 2026",
+            "lieu": "France"
+          }
+        },
+        {
+          "entreprise": "360Learning",
+          "lieu": "France",
+          "secteur": "Logiciels de formation",
+          "type": "Reprise",
+          "date": "15/12/2026",
+          "resume": "Rachète Simbel et ses 125 entreprises clientes",
+          "quoi": "L'éditeur français de plateforme de formation rachète Simbel, start-up parisienne fondée en 2021 par Loïc Jourdain et Charles Gras, qui gère l'administratif et le budget de la formation en entreprise (prévisionnel, certifications, documents pour le financement de la formation professionnelle). Simbel revendique une croissance de 100 % par an et plus de 125 entreprises clientes en Europe, dont Havas, Iliad et Rexel ; elle garde sa marque. Montant non communiqué. 360Learning prévoit d'ajouter des agents d'IA pour la planification, la logistique et le suivi des sessions en présentiel.",
+          "qui": "Organismes de formation en présentiel, lieux de séminaire et de formation, intégrateurs de logiciels RH, agences de contenu pédagogique.",
+          "contact": "Benjamin Marchal, directeur général de 360Learning",
+          "objet": "Simbel et la formation en présentiel",
+          "accroche": "Bonjour Benjamin, j'ai lu que 360Learning rachetait Simbel et voulait ajouter des agents d'IA pour la logistique des formations en présentiel. Avec plus de 125 entreprises clientes à accompagner, le lien avec les organismes de formation devient souvent un sujet à part entière.",
+          "source": {
+            "nom": "Le Monde Informatique",
+            "url": "https://www.lemondeinformatique.fr/it-direction/360learning-rachete-simbel-pour-unifier-la-gestion-de-la-formation-en-entreprise"
+          },
+          "en": {
+            "secteur": "Learning software",
+            "type": "Acquisition",
+            "resume": "Acquires Simbel and its 125 corporate clients",
+            "quoi": "The French learning platform vendor acquires Simbel, a Paris start-up founded in 2021 by Loïc Jourdain and Charles Gras, which handles the admin and budget side of corporate training (forecasts, certifications, paperwork for French training funding). Simbel claims 100% annual growth and over 125 corporate clients in Europe, including Havas, Iliad and Rexel; it keeps its brand. Price not disclosed. 360Learning plans to add AI agents for planning, logistics and tracking of in-person sessions.",
+            "qui": "In-person training providers, seminar and training venues, HR software integrators, learning content agencies.",
+            "contact": "Benjamin Marchal, CEO of 360Learning",
+            "objet": "Simbel and in-person training",
+            "accroche": "Hi Benjamin, I read that 360Learning is acquiring Simbel and plans to add AI agents for in-person training logistics. With over 125 corporate clients to support, the link with training providers often becomes a topic in its own right.",
+            "date": "15 Dec 2026",
+            "lieu": "France"
+          }
+        },
+        {
+          "entreprise": "ReSoil",
+          "lieu": "France",
+          "secteur": "Agriculture bas carbone",
+          "type": "Reprise",
+          "date": "15/12/2026",
+          "resume": "Rachète Sysfarm : 3 000 agriculteurs suivis",
+          "quoi": "ReSoil, société à mission créée en 2022 qui mesure, suit et finance la transition agricole, rachète Sysfarm, éditeur d'outils de diagnostic carbone pour les grandes cultures et l'élevage. Les deux sociétés sont les deux premiers opérateurs du Label bas-carbone en grandes cultures : 3 000 agriculteurs accompagnés sur 550 000 hectares, dans 63 départements et 12 régions, soit 55 % des projets labellisés. Elles lancent une plateforme commune, « ReSoil Carbon », pour les agriculteurs, les industriels et les banques.",
+          "qui": "Coopératives et industriels de l'agroalimentaire, banques agricoles, entreprises qui achètent des crédits carbone locaux, intégrateurs de données agricoles.",
+          "contact": "Direction générale",
+          "objet": "ReSoil Carbon",
+          "accroche": "Bonjour, j'ai lu que ReSoil rachetait Sysfarm et lançait ReSoil Carbon, avec 3 000 agriculteurs suivis sur 550 000 hectares. Réunir deux outils et deux réseaux d'agriculteurs, c'est souvent là que les partenaires de terrain comptent.",
+          "source": {
+            "nom": "Terre-net",
+            "url": "https://www.terre-net.fr/gestion-agricole/article/907534/resoil-acquiert-sysfarm-pour-devenir-l-infrastructure-de-la-transition-agricole-"
+          },
+          "en": {
+            "secteur": "Low-carbon farming",
+            "type": "Acquisition",
+            "resume": "Acquires Sysfarm: 3,000 farmers supported",
+            "quoi": "ReSoil, a mission-driven company founded in 2022 that measures, tracks and finances the farming transition, acquires Sysfarm, which makes carbon assessment tools for arable and livestock farms. The two are the first two operators of France's Label bas-carbone for arable crops: 3,000 farmers supported on 550,000 hectares, across 63 departments and 12 regions, i.e. 55% of labelled projects. They are launching a shared platform, \"ReSoil Carbon\", for farmers, food companies and banks.",
+            "qui": "Farming cooperatives and food manufacturers, agricultural banks, companies buying local carbon credits, farm data integrators.",
+            "contact": "Management",
+            "objet": "ReSoil Carbon",
+            "accroche": "Hello, I read that ReSoil is acquiring Sysfarm and launching ReSoil Carbon, with 3,000 farmers supported on 550,000 hectares. Bringing two tools and two farmer networks together is often where field partners matter most.",
+            "date": "15 Dec 2026",
+            "lieu": "France"
+          }
+        }
+      ],
+      "en": {
+        "titre": "Week of 14–18 December 2026",
+        "court": "14–18 Dec 2026",
+        "publie": "18 Dec 2026"
+      }
+    },
+    {
       "id": "2026-s50",
       "titre": "Semaine du 7 au 11 décembre 2026",
       "court": "7–11 déc. 2026",
