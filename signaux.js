@@ -9,6 +9,164 @@
 window.SIGNAUX = {
   "semaines": [
     {
+      "id": "2026-s52",
+      "titre": "Semaine du 21 au 25 décembre 2026",
+      "court": "21–25 déc. 2026",
+      "publie": "25/12/2026",
+      "signaux": [
+        {
+          "entreprise": "Dachser",
+          "lieu": "Cavaillon",
+          "secteur": "Transport frigorifique alimentaire",
+          "type": "Reprise",
+          "date": "22/12/2026",
+          "resume": "Rachète Chabas et passe de 2 à 16 sites alimentaires en France",
+          "quoi": "Le groupe allemand de logistique a annoncé le 22 décembre un projet de rachat de la totalité de Chabas, entreprise familiale de Cavaillon fondée en 1950, spécialiste du transport de produits frais palettisés sous température contrôlée pour les industriels et la distribution. Chabas compte 16 sites (14 dans le Sud et l'Ouest de la France, plus Celrà près de Gérone et Gênes), environ 730 salariés, plus de 400 véhicules en propre et 156 M€ de chiffre d'affaires en 2025. En France, Dachser ne dessert aujourd'hui l'alimentaire que depuis deux sites, en régions parisienne et lyonnaise ; il veut relier les tournées de Chabas à son réseau alimentaire européen (34 pays). Montant non communiqué ; finalisation espérée au premier trimestre 2027, après l'accord de l'Autorité de la concurrence et la consultation des représentants du personnel.",
+          "qui": "Éditeurs et intégrateurs de logiciels de transport et d'entreposage, fournisseurs de groupes froids et d'équipements de quai, marquage de flotte et signalétique, cabinets de conduite du changement, recruteurs de conducteurs et d'agents de quai.",
+          "contact": "Direction de Dachser en France",
+          "objet": "L'intégration des sites Chabas",
+          "accroche": "Bonjour, j'ai lu que Dachser prévoyait de racheter Chabas et de passer de deux à seize sites alimentaires en France, avec une finalisation espérée au premier trimestre 2027. Relier les tournées de 14 sites à un réseau européen, ça se prépare souvent avant même la signature définitive.",
+          "source": {
+            "nom": "Trans.info",
+            "url": "https://trans.info/fr/dachser-veut-racheter-chabas-et-passer-a-16-sites-en-france-521800"
+          },
+          "en": {
+            "secteur": "Refrigerated food transport",
+            "type": "Acquisition",
+            "resume": "Buys Chabas and goes from 2 to 16 food sites in France",
+            "quoi": "The German logistics group announced on 22 December a plan to buy all of Chabas, a family firm founded in 1950 in Cavaillon that carries palletised fresh food under controlled temperature for manufacturers and retailers. Chabas has 16 sites (14 in the South and West of France, plus Celrà near Girona and Genoa), about 730 employees, over 400 vehicles of its own and €156M in 2025 revenue. In France, Dachser currently serves the food sector from only two sites, around Paris and Lyon; it wants to link Chabas's routes to its European food network (34 countries). Price not disclosed; completion hoped for in Q1 2027, after approval by the French competition authority and consultation of staff representatives.",
+            "qui": "Transport and warehouse software vendors and integrators, refrigeration unit and dock equipment suppliers, fleet branding and signage, change management consultancies, recruiters of drivers and dock staff.",
+            "contact": "Dachser management in France",
+            "objet": "Integrating the Chabas sites",
+            "accroche": "Hello, I read that Dachser plans to buy Chabas and grow from two to sixteen food sites in France, with completion hoped for in Q1 2027. Linking the routes of 14 sites to a European network is often prepared before the final signature.",
+            "date": "22 Dec 2026",
+            "lieu": "Cavaillon"
+          }
+        },
+        {
+          "entreprise": "Nexpublica",
+          "lieu": "France",
+          "secteur": "Logiciels pour les collectivités",
+          "type": "Entrée au capital",
+          "date": "22/12/2026",
+          "resume": "La Caisse des Dépôts et Bain Capital Europe au capital, cap sur l'IA agentique",
+          "quoi": "La Caisse des Dépôts est entrée en négociation exclusive avec Bain Capital Europe en vue d'investir dans Nexpublica : les deux exerceraient un contrôle conjoint, aux côtés de l'équipe de direction. L'éditeur de logiciels pour les secteurs public, parapublic et privé, créé en 1963 par la Caisse des Dépôts et devenu autonome en 2025, propose une plateforme cloud et agentique opérée sur des infrastructures souveraines ; il a racheté en 2026 Wikit, spécialiste de l'IA agentique pour le secteur public. Objectif : accélérer le déploiement de l'IA, notamment agentique, dans les collectivités, pour les citoyens, les élus et les agents publics. Accord définitif après consultation des représentants du personnel, finalisation visée au premier semestre 2027. Montant non communiqué.",
+          "qui": "Hébergeurs et intégrateurs de cloud souverain, cabinets de conseil en transformation numérique publique, organismes de formation des agents territoriaux à l'IA, agences de conception d'interfaces et d'accessibilité.",
+          "contact": "Martin Hubert, président de Nexpublica",
+          "objet": "L'IA agentique dans les collectivités",
+          "accroche": "Bonjour Martin, j'ai lu que la Caisse des Dépôts et Bain Capital Europe se préparaient à entrer au capital de Nexpublica pour accélérer l'IA agentique dans les collectivités. Faire adopter ces outils par les agents et les élus demande souvent autant d'accompagnement sur le terrain que de technique.",
+          "source": {
+            "nom": "Caisse des Dépôts",
+            "url": "https://www.caissedesdepots.fr/presse/la-caisse-des-depots-entre-en-negociation-exclusive-avec-bain-capital-europe-en-vue-dun"
+          },
+          "en": {
+            "secteur": "Software for local authorities",
+            "type": "New shareholders",
+            "resume": "Caisse des Dépôts and Bain Capital Europe step in, with agentic AI in sight",
+            "quoi": "Caisse des Dépôts has entered exclusive talks with Bain Capital Europe to invest in Nexpublica: the two would hold joint control, alongside the management team. The software publisher for the public, semi-public and private sectors, created in 1963 by Caisse des Dépôts and independent since 2025, offers a cloud and agentic platform run on sovereign infrastructure; in 2026 it bought Wikit, a specialist in agentic AI for the public sector. The goal: speed up the rollout of AI, especially agentic AI, in local authorities, for citizens, elected officials and public servants. Final agreement after staff consultation, completion targeted for H1 2027. Amount not disclosed.",
+            "qui": "Sovereign cloud hosts and integrators, public-sector digital transformation consultancies, AI training providers for local government staff, interface design and accessibility agencies.",
+            "contact": "Martin Hubert, chairman of Nexpublica",
+            "objet": "Agentic AI in local authorities",
+            "accroche": "Hi Martin, I read that Caisse des Dépôts and Bain Capital Europe are preparing to invest in Nexpublica to speed up agentic AI in local authorities. Getting staff and elected officials to adopt these tools often takes as much hands-on support as technology.",
+            "date": "22 Dec 2026",
+            "lieu": "France"
+          }
+        },
+        {
+          "entreprise": "Safran",
+          "lieu": "Utah et Michigan (États-Unis)",
+          "secteur": "Aéronautique et défense",
+          "type": "Reprise",
+          "date": "22/12/2026",
+          "resume": "Rachète Triumph Geared Solutions pour 570 M$",
+          "quoi": "Le groupe français annonce le rachat de Triumph Geared Solutions, filiale de Triumph Group, pour une valeur d'entreprise de 570 M$, financée sur sa trésorerie. L'entreprise conçoit, fabrique et entretient des systèmes de transmission de puissance pour moteurs d'avions civils et militaires : moteur LEAP, moteurs d'hélicoptères, avions de combat américains et européens. Elle emploie environ 400 personnes sur deux sites américains, à Park City (Utah) et Macomb (Michigan), et vise plus de 230 M$ de chiffre d'affaires en 2026, surtout dans le militaire. Elle rejoindra la branche Propulsion de Safran, en complément de Safran Transmission Systems. Clôture attendue mi-2027, sous réserve des autorisations réglementaires.",
+          "qui": "Sous-traitants en usinage d'engrenages et en traitements de surface, fournisseurs de pièces de précision, cabinets d'intégration après rachat, spécialistes du contrôle des exportations et de la conformité défense entre la France et les États-Unis.",
+          "contact": "Direction de Safran Transmission Systems",
+          "objet": "Triumph Geared Solutions et Safran Transmission Systems",
+          "accroche": "Bonjour, j'ai lu que Safran rachetait Triumph Geared Solutions, ses 400 salariés et ses deux sites américains, en complément de Safran Transmission Systems. Avec une clôture attendue mi-2027, l'intégration industrielle se prépare souvent dès maintenant.",
+          "source": {
+            "nom": "Safran (communiqué)",
+            "url": "https://www.safran-group.com/fr/espace-presse/safran-porte-acquereur-triumph-geared-solutions-2026-12-22"
+          },
+          "en": {
+            "secteur": "Aerospace and defence",
+            "type": "Acquisition",
+            "resume": "Buys Triumph Geared Solutions for $570M",
+            "quoi": "The French group announces the acquisition of Triumph Geared Solutions, a subsidiary of Triumph Group, for an enterprise value of $570M, paid from its cash. The company designs, builds and services power transmission systems for civil and military aircraft engines: the LEAP engine, helicopter engines, US and European combat aircraft. It employs about 400 people at two US sites, Park City (Utah) and Macomb (Michigan), and expects over $230M in 2026 revenue, mostly military. It will join Safran's Propulsion branch, alongside Safran Transmission Systems. Closing expected in mid-2027, subject to regulatory approvals.",
+            "qui": "Gear machining and surface treatment subcontractors, precision parts suppliers, post-merger integration consultancies, export control and defence compliance specialists between France and the US.",
+            "contact": "Safran Transmission Systems management",
+            "objet": "Triumph Geared Solutions and Safran Transmission Systems",
+            "accroche": "Hello, I read that Safran is buying Triumph Geared Solutions, with its 400 employees and two US sites, to sit alongside Safran Transmission Systems. With closing expected in mid-2027, industrial integration is often prepared right now.",
+            "date": "22 Dec 2026",
+            "lieu": "Utah and Michigan (USA)"
+          }
+        },
+        {
+          "entreprise": "Delanchy",
+          "lieu": "Morbihan",
+          "secteur": "Transport frigorifique des produits de la mer",
+          "type": "Reprise",
+          "date": "22/12/2026",
+          "resume": "Rachète Fret Express Frais et Bruneel : 200 salariés et 145 véhicules en plus",
+          "quoi": "Le groupe morbihannais de transport frigorifique (environ 800 M€ de chiffre d'affaires, 3 600 salariés, 51 sites en France et en Europe) rachète deux transporteurs bretons spécialisés dans les produits de la mer : Fret Express Frais, fondé en 2016 à Lanester (50 collaborateurs, 38 camions), et Bruneel Transports, créé en 1977 à Lorient et présent aussi à Brest (150 collaborateurs, 107 ensembles routiers, 18,5 M€ de chiffre d'affaires). Au total, environ 200 collaborateurs et 145 véhicules et ensembles routiers rejoignent le groupe, qui renforce son maillage en Bretagne. Rachat annoncé sur la page LinkedIn de Delanchy ; montant et calendrier non précisés.",
+          "qui": "Concessionnaires et ateliers poids lourds, fournisseurs de groupes frigorifiques et de carrosseries isothermes, éditeurs de logiciels d'exploitation transport, organismes de formation des conducteurs, recruteurs de conducteurs routiers.",
+          "contact": "Direction du groupe Delanchy",
+          "objet": "Fret Express Frais et Bruneel",
+          "accroche": "Bonjour, j'ai lu que Delanchy reprenait Fret Express Frais et Bruneel Transports, soit environ 200 collaborateurs et 145 véhicules en plus en Bretagne. Faire rouler deux flottes de plus sous les mêmes règles passe souvent par l'entretien, l'outil d'exploitation et la formation des conducteurs.",
+          "source": {
+            "nom": "Bretagne Économique",
+            "url": "https://www.bretagne-economique.com/actualites/delanchy-rachete-deux-transporteurs-bretons-et-renforce-son-poids-dans-la-logistique-des-produits-de-la-mer/"
+          },
+          "en": {
+            "secteur": "Refrigerated seafood transport",
+            "type": "Acquisition",
+            "resume": "Buys Fret Express Frais and Bruneel: 200 staff and 145 vehicles added",
+            "quoi": "The Morbihan-based refrigerated transport group (about €800M in revenue, 3,600 employees, 51 sites in France and Europe) is buying two Breton hauliers specialising in seafood: Fret Express Frais, founded in 2016 in Lanester (50 staff, 38 trucks), and Bruneel Transports, created in 1977 in Lorient and also present in Brest (150 staff, 107 tractor-trailers, €18.5M in revenue). In total, about 200 staff and 145 vehicles and tractor-trailers join the group, which strengthens its network in Brittany. Deal announced on Delanchy's LinkedIn page; price and timetable not disclosed.",
+            "qui": "Truck dealers and workshops, refrigeration unit and insulated body suppliers, transport operations software vendors, driver training providers, truck driver recruiters.",
+            "contact": "Delanchy group management",
+            "objet": "Fret Express Frais and Bruneel",
+            "accroche": "Hello, I read that Delanchy is taking over Fret Express Frais and Bruneel Transports, adding about 200 staff and 145 vehicles in Brittany. Running two more fleets under the same rules often comes down to maintenance, the operations software and driver training.",
+            "date": "22 Dec 2026",
+            "lieu": "Morbihan"
+          }
+        },
+        {
+          "entreprise": "AMCO | CPM",
+          "lieu": "Paris et Lyon",
+          "secteur": "Conseil en performance financière",
+          "type": "Reprise",
+          "date": "23/12/2026",
+          "resume": "Rachète Agile Advisory et renforce sa présence en France",
+          "quoi": "Le cabinet européen de conseil en finance, basé en Suisse, soutenu par Deutsche Private Equity et né en mars 2026 de la fusion de CPM Partners et d'AMCO Solutions, rachète Agile Advisory, cabinet français de conseil en gestion de la performance financière installé à Paris et à Lyon, qui met en œuvre les plateformes CCH Tagetik et Oracle Hyperion Financial Management. Les cofondateurs Sébastien Jean-Michel, Adrien Anadon, Mathias Villoing et Jérémy Moiraud rejoignent le groupe avec leur équipe ; Agile Advisory y sera entièrement intégré. Le groupe compte désormais environ 500 consultants dans 17 pays. Il avait déjà racheté en septembre Green-ty Advisory, cabinet français de conseil en trésorerie. Montant non communiqué.",
+          "qui": "Recruteurs de consultants finance, organismes de formation et de certification sur CCH Tagetik, éditeurs de solutions de données financières complémentaires, prestataires d'événements clients et de marketing pour cabinets de conseil.",
+          "contact": "Adrien Anadon, cofondateur d'Agile Advisory",
+          "objet": "Agile Advisory chez AMCO | CPM",
+          "accroche": "Bonjour Adrien, j'ai lu qu'Agile Advisory rejoignait AMCO | CPM avec toute son équipe, pour renforcer la pratique CCH Tagetik du groupe en France. Après un rachat, le recrutement de consultants et la présentation de la nouvelle offre aux clients reviennent souvent en tête des priorités.",
+          "source": {
+            "nom": "Consultancy.eu",
+            "url": "https://www.consultancy.eu/news/14890/amco-cpm-acquires-french-finance-consulting-firm-agile-advisory"
+          },
+          "en": {
+            "secteur": "Financial performance consulting",
+            "type": "Acquisition",
+            "resume": "Buys Agile Advisory and grows in France",
+            "quoi": "The European finance consultancy, based in Switzerland, backed by Deutsche Private Equity and formed in March 2026 by the merger of CPM Partners and AMCO Solutions, is buying Agile Advisory, a French corporate performance management consultancy in Paris and Lyon that implements the CCH Tagetik and Oracle Hyperion Financial Management platforms. Co-founders Sébastien Jean-Michel, Adrien Anadon, Mathias Villoing and Jérémy Moiraud join the group with their team; Agile Advisory will be fully integrated. The group now has about 500 consultants in 17 countries. In September it had already bought Green-ty Advisory, a French treasury consultancy. Price not disclosed.",
+            "qui": "Finance consultant recruiters, CCH Tagetik training and certification providers, complementary financial data software vendors, client event and marketing providers for consultancies.",
+            "contact": "Adrien Anadon, co-founder of Agile Advisory",
+            "objet": "Agile Advisory joins AMCO | CPM",
+            "accroche": "Hi Adrien, I read that Agile Advisory is joining AMCO | CPM with its whole team, to strengthen the group's CCH Tagetik practice in France. After an acquisition, hiring consultants and presenting the new offer to clients often move to the top of the list.",
+            "date": "23 Dec 2026",
+            "lieu": "Paris and Lyon"
+          }
+        }
+      ],
+      "en": {
+        "titre": "Week of 21–25 December 2026",
+        "court": "21–25 Dec 2026",
+        "publie": "25 Dec 2026"
+      }
+    },
+    {
       "id": "2026-s51",
       "titre": "Semaine du 14 au 18 décembre 2026",
       "court": "14–18 déc. 2026",
