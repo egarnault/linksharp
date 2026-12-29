@@ -11,6 +11,7 @@
   --rim-d:inset 0 0 0 1px rgba(255,255,255,.13),inset 1.5px 2px 2px -1px rgba(255,255,255,.62),inset -1.5px -2px 3px -1px rgba(255,255,255,.34),inset 0 0 40px rgba(143,162,255,.09);
   --nuit:linear-gradient(135deg,rgba(255,255,255,.13),rgba(255,255,255,.035) 45%,rgba(255,255,255,.09));
 }
+html{scroll-padding-top:104px}
 body{background:#F5F5F7;letter-spacing:-.011em;font-optical-sizing:auto}
 body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:
   radial-gradient(46vw 60vh at 6% 82%,rgba(143,162,255,.38),transparent 72%),
@@ -40,7 +41,7 @@ h1 em,h2 em{color:transparent;background:linear-gradient(165deg,#8397FF 5%,#4A66
 .sh-in{position:relative;z-index:0;pointer-events:auto;width:min(1040px,calc(100% - 32px));height:64px;padding:0 9px 0 24px;gap:22px;color:#fff}
 .sh-in::before{content:"";position:absolute;inset:0;z-index:-1;border-radius:32px;background:rgba(20,24,42,.62);-webkit-backdrop-filter:blur(20px) saturate(1.7);backdrop-filter:blur(20px) saturate(1.7);box-shadow:var(--rim-d),0 16px 40px -18px rgba(0,0,0,.6);transition:background .35s,box-shadow .35s}
 .sh.clair .sh-in{color:var(--ink)}
-.sh.clair .sh-in::before{background:rgba(255,255,255,.58);box-shadow:var(--rim),0 16px 40px -20px rgba(35,56,184,.5)}
+.sh.clair .sh-in::before{background:rgba(255,255,255,.74);box-shadow:var(--rim),0 16px 40px -20px rgba(35,56,184,.5)}
 .sh-brand{font-weight:700;letter-spacing:-.035em;font-size:20px}
 .sh-in .sh-brand,.mm-btn{transition:color .35s}
 .mm-btn{color:inherit;font-weight:500;letter-spacing:-.015em;border-radius:999px;padding:9px 14px}

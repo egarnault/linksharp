@@ -45,8 +45,8 @@
     d.head.appendChild(st);
     var poser=function(){
       var W=Math.round(barre.offsetWidth), H=Math.round(barre.offsetHeight); if(!W||W===lg) return; lg=W;
-      if(der) der.el.remove(); der=filtre(W,H,32,26,70,7);
-      st.textContent=".sh-in::before{-webkit-backdrop-filter:"+der.url+" saturate(1.7);backdrop-filter:"+der.url+" saturate(1.7)}";
+      if(der) der.el.remove(); der=filtre(W,H,32,26,60,.4);
+      st.textContent=".sh-in::before{backdrop-filter:blur(14px) "+der.url+" saturate(1.7)}";
     };
     poser(); w.addEventListener("resize",function(){clearTimeout(tm); tm=setTimeout(poser,180);});
   }
